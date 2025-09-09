@@ -1,0 +1,34 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background:lightskyblue;
+  color: #333;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #222;
+  color: #fff;
+  padding: 12px 20px;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.navbar a.active {
+  color:green;
+  padding-bottom: 3px;
+}
